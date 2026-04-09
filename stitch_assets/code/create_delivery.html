@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FastSupply | Create Delivery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#b28c5b",
+              "surface-dim": "#dbd9dd",
+              "on-primary-fixed": "#071b3b",
+              "surface": "#fbf8fc",
+              "surface-variant": "#e4e2e5",
+              "outline": "#75777f",
+              "on-background": "#1b1b1e",
+              "on-surface": "#1b1b1e",
+              "on-surface-variant": "#44474e",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fbf8fc",
+              "on-error": "#ffffff",
+              "tertiary": "#241300",
+              "primary-container": "#1a2b4c",
+              "background": "#fbf8fc",
+              "on-secondary-fixed": "#002113",
+              "secondary-fixed": "#6ffbbe",
+              "on-secondary": "#ffffff",
+              "primary": "#031636",
+              "secondary": "#006c49",
+              "tertiary-container": "#3f2600",
+              "on-secondary-fixed-variant": "#005236",
+              "primary-fixed-dim": "#b6c6f0",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "inverse-surface": "#303033",
+              "outline-variant": "#c5c6cf",
+              "primary-fixed": "#d8e2ff",
+              "surface-container-highest": "#e4e2e5",
+              "secondary-container": "#6bf8bb",
+              "secondary-fixed-dim": "#4edea3",
+              "surface-container-low": "#f5f3f6",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#2a1800",
+              "on-primary-container": "#8293ba",
+              "on-tertiary": "#ffffff",
+              "surface-tint": "#4e5e82",
+              "surface-container-high": "#e9e7eb",
+              "on-secondary-container": "#00714d",
+              "inverse-on-surface": "#f2f0f3",
+              "tertiary-fixed-dim": "#eabf8a",
+              "inverse-primary": "#b6c6f0",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#5e4117",
+              "on-primary-fixed-variant": "#364669",
+              "surface-container": "#efedf0",
+              "tertiary-fixed": "#ffddb5"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-panel {
+            background: rgba(251, 248, 252, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .step-active {
+            box-shadow: 0 0 0 4px rgba(0, 108, 73, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top Navigation Anchor (Shared Component) -->
+<header class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="material-symbols-outlined text-primary text-2xl" data-icon="arrow_back">arrow_back</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-lg tracking-tight text-[#031636]">FastSupply</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-400" data-icon="notifications">notifications</span>
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="professional portrait of a confident man with a friendly expression in a clean studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI7g7D5wB4gK4NoC8EpBhgNdCDNaPoqpFRoMsRNKhfya8HOXjck5QX770TIBW2ly4KiDLhFeQaDdaqmSmRHYgPia9Yntu_WBSSMEM61SklnIFxoQaG4r1MlB2XFW8Jdf1-tcRDa44flrdfx42YrVe6vKEMQ2JFK4WppXqCBUUvOocW24gaTarugxQ-aKNLlecWGbYsiM21h4h_XRV0oLdZ473M4ISKLivyRY2jpZpBGqp2HIyK03xOrRvn7rErBGCvuCY2BnQk3Nx9"/>
+</div>
+</div>
+</div>
+<div class="bg-slate-100/50 dark:bg-slate-800/50 h-[1px] w-full"></div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Step Indicator (Editorial Style) -->
+<section class="mb-10 flex items-center justify-between">
+<div class="flex flex-col gap-2">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary">Step 02 of 03</span>
+<h2 class="text-3xl font-extrabold tracking-tighter text-primary">Delivery Details</h2>
+</div>
+<div class="flex gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<div class="w-8 h-2 rounded-full bg-secondary step-active"></div>
+<div class="w-2 h-2 rounded-full bg-surface-container-highest"></div>
+</div>
+</section>
+<!-- Main Form Canvas -->
+<div class="space-y-8">
+<!-- Route Section (Glassmorphism + Bento Style) -->
+<section class="bg-surface-container-low p-1 rounded-xl">
+<div class="bg-surface-container-lowest rounded-lg p-6 space-y-6">
+<!-- Pickup -->
+<div class="group relative">
+<label class="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-2">Pickup Location</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-secondary" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<input class="w-full pl-12 pr-12 py-4 bg-surface-container-high border-none rounded-lg focus:ring-2 focus:ring-secondary/20 transition-all text-on-surface placeholder:text-outline-variant" placeholder="Search pickup address..." type="text"/>
+<button class="absolute right-4 text-outline hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+</button>
+</div>
+</div>
+<!-- Visual Connector -->
+<div class="flex items-center gap-4 px-6 -my-4 h-8">
+<div class="w-0.5 h-full bg-gradient-to-b from-secondary to-outline-variant opacity-30 ml-1.5"></div>
+</div>
+<!-- Drop-off -->
+<div class="group relative">
+<label class="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-2">Drop-off Location</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-error" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<input class="w-full pl-12 pr-12 py-4 bg-surface-container-high border-none rounded-lg focus:ring-2 focus:ring-secondary/20 transition-all text-on-surface placeholder:text-outline-variant" placeholder="Where is it going?" type="text"/>
+<button class="absolute right-4 text-outline hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Preview (Asymmetric Bleed) -->
+<section class="relative h-48 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="minimalist map view showing a delivery route with a green path across an urban city grid with clean silver and midnight blue styling" data-location="Chicago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnCRZFMTRmo0_SdlLHPyHh5Xcg1WtzB0TflnVSPNskwmgN7NZoKvHjVoUBOPBj5oVg4mkJObYOeFpK1u_99rVaXsNC44XHDiDNNH_pc97h1elgwO_31yP9KuiUFZIV5rUYHCB93IKTAzmlyglcQtVT6zfxODpdUddhqSMtWSGrhhNwSoanM-I1uQKh3rzzwUHcPr7Bb--HjxCDOcErAGKctbuUKtKH80B-RjSroA6Zv4B0_XftQqD1S2fBp9Bc67GPYiwhub6j_mka"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-2 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full text-xs font-bold text-primary">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                    Calculating optimal route...
+                </div>
+</section>
+<!-- Package Configuration (Bento Style) -->
+<section class="grid grid-cols-2 gap-4">
+<!-- Weight Card -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary-fixed-dim mb-4" data-icon="weight" style="font-variation-settings: 'FILL' 1;">weight</span>
+<label class="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-4">Total Weight</label>
+</div>
+<select class="w-full bg-transparent border-none text-2xl font-bold p-0 focus:ring-0 text-primary cursor-pointer">
+<option>Under 2kg</option>
+<option>2kg - 5kg</option>
+<option>5kg - 10kg</option>
+<option>Over 10kg</option>
+</select>
+</div>
+<!-- Size Card -->
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary-fixed-dim mb-4" data-icon="package_2" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<label class="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-4">Parcel Size</label>
+</div>
+<select class="w-full bg-transparent border-none text-2xl font-bold p-0 focus:ring-0 text-primary cursor-pointer">
+<option>Small (Box)</option>
+<option>Medium (Crate)</option>
+<option>Large (Pallet)</option>
+<option>Custom</option>
+</select>
+</div>
+<!-- Description (Full Width Bento) -->
+<div class="col-span-2 bg-surface-container-low p-6 rounded-lg">
+<label class="block text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-4">Item Description</label>
+<textarea class="w-full bg-surface-container-high border-none rounded-lg focus:ring-2 focus:ring-secondary/20 text-on-surface p-4 placeholder:text-outline-variant" placeholder="Tell us more about the items (fragile, perishable, etc.)" rows="3"></textarea>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer Fare Estimate & Action (Fixed Kinetic Anchor) -->
+<footer class="fixed bottom-0 left-0 w-full z-50">
+<!-- Floating Glass Fare Card -->
+<div class="mx-auto max-w-2xl px-6 mb-6">
+<div class="glass-panel p-6 rounded-xl shadow-[0_-10px_40px_rgba(27,27,30,0.06)] border border-white/20 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Estimated Fare</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-black tracking-tighter text-primary">$24.50</span>
+<span class="text-xs font-bold text-secondary">USD</span>
+</div>
+</div>
+<div class="h-12 w-[1px] bg-outline-variant opacity-20 mx-4"></div>
+<div class="flex flex-col items-end">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Arrival</span>
+<span class="text-lg font-bold text-primary tracking-tight">~45 mins</span>
+</div>
+</div>
+</div>
+<!-- Primary Action -->
+<div class="bg-white/80 backdrop-blur-md px-6 pb-10 pt-4 flex gap-4">
+<button class="flex-1 bg-surface-container-highest text-primary font-bold py-5 rounded-full active:scale-95 transition-all text-center">
+                Save Draft
+            </button>
+<button class="flex-[2] bg-secondary text-on-secondary font-black py-5 rounded-full active:scale-95 transition-all shadow-lg shadow-secondary/20 flex items-center justify-center gap-3">
+                Submit Request
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</footer>
+<!-- Mobile Navigation Shell (Filtered/Suppressed for Task Focus - Only showing minimal needed or hidden) -->
+<!-- BottomNavBar hidden as per "Task-Focused" rule in JSON hierarchy -->
+</body></html>

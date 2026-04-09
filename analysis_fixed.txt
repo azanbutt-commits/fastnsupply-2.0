@@ -1,0 +1,152 @@
+﻿Analyzing fastNsupply...                                        
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\kinetic_widgets.dart:40:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\kinetic_widgets.dart:83:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\kinetic_widgets.dart:87:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\kinetic_widgets.dart:163:42 - deprecated_member_use
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\admin\dashboard.dart:4:8 - uri_does_not_exist
+  error - Invalid constant value - lib\features\admin\dashboard.dart:62:32 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\admin\dashboard.dart:62:32 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\admin\dashboard.dart:78:18 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\admin\dashboard.dart:88:18 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\dashboard.dart:91:47 - deprecated_member_use
+  error - Undefined name 'LucideIcons' - lib\features\admin\dashboard.dart:107:49 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\admin\dashboard.dart:108:49 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\admin\dashboard.dart:109:45 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\admin\dashboard.dart:110:47 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\dashboard.dart:121:60 - deprecated_member_use
+  error - Undefined name 'GoogleFonts' - lib\features\admin\dashboard.dart:132:24 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\dashboard.dart:136:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\dashboard.dart:244:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\dashboard.dart:259:92 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\admin\dashboard.dart:265:52 - deprecated_member_use
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\auth\login_screen.dart:4:8 - uri_does_not_exist
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:25:44 - deprecated_member_use
+  error - Undefined name 'LucideIcons' - lib\features\auth\login_screen.dart:76:33 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\auth\login_screen.dart:83:33 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:124:65 - deprecated_member_use
+  error - Undefined name 'LucideIcons' - lib\features\auth\login_screen.dart:141:60 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\auth\login_screen.dart:143:60 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:158:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:205:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:207:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:214:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\login_screen.dart:231:60 - deprecated_member_use
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\auth\splash_screen.dart:4:8 - uri_does_not_exist
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\splash_screen.dart:26:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\splash_screen.dart:41:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\splash_screen.dart:63:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\splash_screen.dart:100:61 - deprecated_member_use
+  error - Invalid constant value - lib\features\auth\splash_screen.dart:121:45 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\auth\splash_screen.dart:121:45 - undefined_identifier
+  error - The constructor being called isn't a const constructor - lib\features\auth\splash_screen.dart:128:52 - const_with_non_const
+  error - Invalid constant value - lib\features\auth\splash_screen.dart:196:36 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\auth\splash_screen.dart:196:36 - undefined_identifier
+  error - Invalid constant value - lib\features\auth\splash_screen.dart:222:38 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\auth\splash_screen.dart:222:38 - undefined_identifier
+  error - Invalid constant value - lib\features\auth\splash_screen.dart:223:38 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\auth\splash_screen.dart:223:38 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\auth\splash_screen.dart:243:18 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\auth\splash_screen.dart:251:18 - undefined_identifier
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\customer\create_delivery.dart:4:8 - uri_does_not_exist
+  error - Invalid constant value - lib\features\customer\create_delivery.dart:20:28 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:20:28 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\customer\create_delivery.dart:24:18 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:45:60 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:51:95 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:55:86 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:57:85 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:69:61 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:74:88 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:82:57 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:87:97 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:128:21 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\create_delivery.dart:128:41 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\create_delivery.dart:165:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\create_delivery.dart:171:51 - deprecated_member_use
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\customer\dashboard.dart:4:8 - uri_does_not_exist
+  error - Invalid constant value - lib\features\customer\dashboard.dart:75:26 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:75:26 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:105:29 - deprecated_member_use
+  error - Invalid constant value - lib\features\customer\dashboard.dart:133:30 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:133:30 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:135:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:167:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:168:36 - deprecated_member_use
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:210:11 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:217:11 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:234:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:247:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:269:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:306:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:330:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:360:59 - deprecated_member_use
+  error - Undefined name 'GoogleFonts' - lib\features\customer\dashboard.dart:405:18 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:409:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:434:33 - deprecated_member_use
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:443:25 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:444:25 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:445:25 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\customer\dashboard.dart:446:25 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:456:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\dashboard.dart:462:87 - deprecated_member_use
+  error - Undefined name 'GoogleFonts' - lib\features\customer\dashboard.dart:467:22 - undefined_identifier
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\customer\live_tracking.dart:4:8 - uri_does_not_exist
+  error - Invalid constant value - lib\features\customer\live_tracking.dart:35:36 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\customer\live_tracking.dart:35:36 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:82:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:104:59 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:175:87 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:190:89 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:198:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:213:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\live_tracking.dart:215:60 - deprecated_member_use
+  error - Invalid constant value - lib\features\customer\live_tracking.dart:232:22 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\customer\live_tracking.dart:232:22 - undefined_identifier
+  error - Invalid constant value - lib\features\customer\live_tracking.dart:254:28 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\customer\live_tracking.dart:254:28 - undefined_identifier
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - lib\features\driver\dashboard.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:43:82 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:45:81 - undefined_identifier
+  error - Invalid constant value - lib\features\driver\dashboard.dart:68:32 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:68:32 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\driver\dashboard.dart:92:18 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\features\driver\dashboard.dart:102:18 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:105:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:120:33 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\features\driver\dashboard.dart:143:13 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:172:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:205:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:207:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:224:53 - deprecated_member_use
+  error - Invalid constant value - lib\features\driver\dashboard.dart:240:30 - invalid_constant
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:240:30 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:242:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:265:33 - deprecated_member_use
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:274:25 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:275:25 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:276:25 - undefined_identifier
+  error - Undefined name 'LucideIcons' - lib\features\driver\dashboard.dart:277:25 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:287:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\driver\dashboard.dart:290:90 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+  error - Target of URI doesn't exist: 'package:lucide_icons_flutter/lucide_icons_flutter.dart' - test_icons.dart:1:8 - uri_does_not_exist
+   info - Don't invoke 'print' in production code - test_icons.dart:5:3 - avoid_print
+  error - Undefined name 'Lucide' - test_icons.dart:5:9 - undefined_identifier
+
+flutter : 133 issues 
+found. (ran in 3.3s)
+At line:1 char:1
++ flutter analyze > 
+analysis_output.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (133  
+   issues found. (ran in   
+  3.3s):String) [], Rem    
+oteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+

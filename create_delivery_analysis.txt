@@ -1,0 +1,4 @@
+[error] Undefined name 'GoogleFonts' (e:\flutter_projects\fastnsupply\lib\features\customer\create_delivery.dart:24:18)
+[error] The getter 'weight' isn't defined for the type 'LucideIcons' (e:\flutter_projects\fastnsupply\lib\features\customer\create_delivery.dart:55:98)
+[info] 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss (e:\flutter_projects\fastnsupply\lib\features\customer\create_delivery.dart:165:64)
+[info] 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss (e:\flutter_projects\fastnsupply\lib\features\customer\create_delivery.dart:171:51)
